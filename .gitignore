@@ -1,0 +1,29 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+*.exp
+*.lib
+
+# Visual Studio / Code::Blocks / Dev-C++ build junk
+Debug/
+Release/
+x64/
+x86/
+.vs/
+*.ilk
+*.pdb
+*.suo
+*.user
+*.vcxproj.user
+*.sdf
+*.opensdf
+*.layout
+*.depend
+
+# Runtime-generated data files (created automatically when the program runs)
+loans.txt
+loansBackup.bin
+history.txt
+temp.txt
